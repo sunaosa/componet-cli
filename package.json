@@ -1,0 +1,19 @@
+{
+  "name": "create-component-hill-cli",
+  "version": "0.1.3",
+  "description": "Scaffold generator for demo-component library template.",
+  "type": "module",
+  "bin": {
+    "create-component-hill-cli": "./bin/create-component-hill-cli.mjs"
+  },
+  "files": [
+    "bin",
+    "template",
+    "README.md"
+  ],
+  "scripts": {
+    "create": "node ./bin/create-component-hill-cli.mjs",
+    "check": "node ./bin/create-component-hill-cli.mjs --help"
+  },
+  "license": "MIT"
+}
